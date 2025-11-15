@@ -1,0 +1,993 @@
+[
+  {
+    "question_id": "1",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Choose the correct option from the following regarding nineteenth century 'liberalism':",
+    "options": [
+      "Monarchy, social hierarchy and property must be maintained.",
+      "The abolition of state-imposed restrictions on the movement of goods and capital.",
+      "Criticised the glorification of reason and science.",
+      "Not tolerating dissent and imposing censorship."
+    ],
+    "constraints": "",
+    "topic": "Nationalism in Europe",
+    "sub_topics": [
+      "Liberal Nationalism"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "2",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Choose the correct option regarding the Axis powers in the Second World War.",
+    "options": [
+      "Germany, Italy and China",
+      "Britain, France and Germany",
+      "Germany, France and Italy",
+      "Germany, Japan and Italy"
+    ],
+    "constraints": "",
+    "topic": "Nationalism in India",
+    "sub_topics": [
+      "The Second World War"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "3",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Arrange the following events in chronological order and choose the correct option :\nI. Establishment of Depressed Classes Association\nII. Gandhi-Irwin Pact\nIII. Formation of the Indian Chambers of Commerce and Industry (FICCI)\nIV. Second Round Table Conference in London",
+    "options": [
+      "I, II, III, IV",
+      "II, I, III, IV",
+      "III, I, II, IV",
+      "IV, I, II, III"
+    ],
+    "constraints": "",
+    "topic": "Nationalism in India",
+    "sub_topics": [
+      "Civil Disobedience Movement"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Analyzing",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "4",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Choose the correct option to fill in the blank.\nThe Vernacular Press Act was passed in ___________ on the lines of the Irish Press Act.",
+    "options": [
+      "1878",
+      "1968",
+      "1887",
+      "1778"
+    ],
+    "constraints": "",
+    "topic": "Nationalism in India",
+    "sub_topics": [
+      "The Vernacular Press Act"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "5",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Two statements are given below. They are Assertion (A) and Reason (R). Read both the statements and choose the correct option.\nAssertion (A) : We need to protect forests and wildlife.\nReason (R) : Conservation maintains ecological diversity.",
+    "options": [
+      "(A) is true, but (R) is false.",
+      "(A) is false, but (R) is true.",
+      "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+    ],
+    "constraints": "",
+    "topic": "Resources and Development",
+    "sub_topics": [
+      "Forest and Wildlife Resources"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "6",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "In which one of the following states are 'Tankas' prominently prevalent for rainwater harvesting ?",
+    "options": [
+      "Tamil Nadu",
+      "Rajasthan",
+      "Bihar",
+      "Jharkhand"
+    ],
+    "constraints": "",
+    "topic": "Water Resources",
+    "sub_topics": [
+      "Rainwater Harvesting"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "7",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Read the following features of plantation agriculture and choose the correct option:\nI. A single crop is grown on a large area.\nII. It is capital intensive farming.\nIII. It is practised in areas of high population pressure on land.\nIV. Food grain crops are the major crops of this type of farming.",
+    "options": [
+      "Only I and II are correct.",
+      "Only II and III are correct.",
+      "Only III and IV are correct.",
+      "Only I and IV are correct."
+    ],
+    "constraints": "",
+    "topic": "Agriculture",
+    "sub_topics": [
+      "Plantation Agriculture"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "8",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Which one of the following is a non-conventional source of energy ?",
+    "options": [
+      "Natural gas",
+      "Petroleum",
+      "Coal",
+      "Geothermal energy"
+    ],
+    "constraints": "",
+    "topic": "Minerals and Energy Resources",
+    "sub_topics": [
+      "Non-conventional Energy Resources"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "9",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Two statements are given below. They are Assertion (A) and Reason (R). Read both the statements and choose the correct option.\nAssertion (A) : Power sharing is the spirit of democracy.\nReason (R) : A legitimate government is one where all the groups connect with the government through their participation.",
+    "options": [
+      "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+      "(A) is true, but (R) is false.",
+      "(A) is false, but (R) is true."
+    ],
+    "constraints": "",
+    "topic": "Power Sharing",
+    "sub_topics": [
+      "Why Power Sharing is Desirable"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Analyzing",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "10",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Vertical division of power is :",
+    "options": [
+      "Power is shared among different organs of government.",
+      "Power is shared among different social groups.",
+      "Power is shared among different pressure groups.",
+      "Power is shared among different levels of governments."
+    ],
+    "constraints": "",
+    "topic": "Federalism",
+    "sub_topics": [
+      "What is Federalism?"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "11",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Refer to the following countries with federal political system and choose the correct option :\nI. United States of America\nII. China\nIII. Japan\nIV. India",
+    "options": [
+      "Only I and II are correct.",
+      "Only II and III are correct.",
+      "Only III and IV are correct.",
+      "Only I and IV are correct."
+    ],
+    "constraints": "",
+    "topic": "Federalism",
+    "sub_topics": [
+      "Countries with Federalism"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "12",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Which one of the following is the majority community in Sri Lanka ?",
+    "options": [
+      "Sinhalas",
+      "Indian Tamils",
+      "Sri Lankan Tamils",
+      "Christians"
+    ],
+    "constraints": "",
+    "topic": "Power Sharing",
+    "sub_topics": [
+      "Majoritarianism in Sri Lanka"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "13",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Choose the correct option regarding the Concurrent List of legislative rights in India.",
+    "options": [
+      "Currency, Irrigation, Adoption and Computer Software",
+      "Defense, Foreign Affairs, Banking and Communication",
+      "Police, Business, Commerce and Agriculture",
+      "Education, Forest, Marriage and Adoption"
+    ],
+    "constraints": "",
+    "topic": "Federalism",
+    "sub_topics": [
+      "Lists of legislative rights in India"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "14",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Which one of the following orders has been passed by the Supreme Court to reform political parties in India ?",
+    "options": [
+      "It is mandatory for all parties to hold organizational elections.",
+      "It is mandatory for all parties to file income tax returns.",
+      "It is mandatory for all the candidates to give details of criminal cases on affidavit.",
+      "Issuing orders to regulate the internal working of parties."
+    ],
+    "constraints": "",
+    "topic": "Political Parties",
+    "sub_topics": [
+      "Reforming Political Parties"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "15",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Which one of the following is the main source of a bank's income ?",
+    "options": [
+      "Money obtained from Reserve Bank",
+      "Money received from demand deposit",
+      "Money obtained as interest on loan from the borrower",
+      "Money received from the property of a defaulting borrower"
+    ],
+    "constraints": "",
+    "topic": "Money and Credit",
+    "sub_topics": [
+      "Banks and their functions"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "16",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Which one of the following sources meets the needs of loan of rural households in India to the maximum extent?",
+    "options": [
+      "Commercial Bank",
+      "Cooperative Societies",
+      "Moneylender",
+      "Businessman"
+    ],
+    "constraints": "",
+    "topic": "Money and Credit",
+    "sub_topics": [
+      "Sources of credit for rural households"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "17",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Study the given picture. The work being done in the picture comes under which of the following sectors of the economy ?",
+    "options": [
+      "Primary",
+      "Secondary",
+      "Tertiary",
+      "Quaternary"
+    ],
+    "constraints": "",
+    "topic": "Sectors of Indian Economy",
+    "sub_topics": [
+      "Sectors of Economy"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Applying",
+    "image_associated": "true"
+  },
+  {
+    "question_id": "18",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Choose the correct pair regarding the sectors of economy.",
+    "options": [
+      "Primary \u2013 Mining",
+      "Secondary \u2013 Flower cultivation",
+      "Tertiary \u2013 Fishing",
+      "Secondary \u2013 Bee-keeping"
+    ],
+    "constraints": "",
+    "topic": "Sectors of Indian Economy",
+    "sub_topics": [
+      "Sectors of Economy"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "19",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Which one of the following states has the highest Human Development Index ?",
+    "options": [
+      "Punjab",
+      "Gujarat",
+      "Rajasthan",
+      "Kerala"
+    ],
+    "constraints": "",
+    "topic": "Development",
+    "sub_topics": [
+      "Human Development Index"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "20",
+    "section": "A",
+    "question_type": "Multiple Choice",
+    "marks": "1",
+    "question_text": "Choose the correct option to fill in the blank.\nWorld Trade Organisation was started at the initiative of the ___________ countries.",
+    "options": [
+      "Developed",
+      "Developing",
+      "Non-aligned",
+      "Communist"
+    ],
+    "constraints": "",
+    "topic": "Globalization and the Indian Economy",
+    "sub_topics": [
+      "World Trade Organization"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "21. (a)",
+    "section": "B",
+    "question_type": "Very Short Answer",
+    "marks": "2",
+    "question_text": "How did the Silk Route connect the world ? Explain with any two examples.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 40 words.",
+    "topic": "Globalization",
+    "sub_topics": [
+      "Silk Route",
+      "Trade",
+      "Cultural Exchange"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "21. (b)",
+    "section": "B",
+    "question_type": "Very Short Answer",
+    "marks": "2",
+    "question_text": "How did our foods facilitate cultural exchanges between distant countries ? Explain with any two examples.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 40 words.",
+    "topic": "Globalization",
+    "sub_topics": [
+      "Food",
+      "Cultural Exchange",
+      "Trade"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "22.",
+    "section": "B",
+    "question_type": "Very Short Answer",
+    "marks": "2",
+    "question_text": "\"In sedimentary rocks a number of minerals occur in beds or layers.\u201d Support the statement with example.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 40 words.",
+    "topic": "Resources and Development",
+    "sub_topics": [
+      "Minerals",
+      "Sedimentary Rocks",
+      "Rock Formation"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Applying",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "23.",
+    "section": "B",
+    "question_type": "Very Short Answer",
+    "marks": "2",
+    "question_text": "Why are constitutional provisions necessary for the success of federalism ? Explain.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 40 words.",
+    "topic": "Federalism",
+    "sub_topics": [
+      "Constitution",
+      "Division of Powers",
+      "Government Systems"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "24.",
+    "section": "B",
+    "question_type": "Very Short Answer",
+    "marks": "2",
+    "question_text": "Analyse the role of Information and Communication Technology in making globalization possible.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 40 words.",
+    "topic": "Globalization",
+    "sub_topics": [
+      "ICT",
+      "Communication",
+      "Technology"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Analyzing",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "25. (a)",
+    "section": "C",
+    "question_type": "Short Answer",
+    "marks": "3",
+    "question_text": "Analyse the economic impacts of the Non-Cooperation Movement.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 60 words.",
+    "topic": "Nationalism in India",
+    "sub_topics": [
+      "Non-Cooperation Movement",
+      "Economic Impact"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Analyzing",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "25. (b)",
+    "section": "C",
+    "question_type": "Short Answer",
+    "marks": "3",
+    "question_text": "\"In India, the growth of modern nationalism was intimately connected to the anti-colonial movement.\u201d Analyse the statement.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 60 words.",
+    "topic": "Nationalism in India",
+    "sub_topics": [
+      "Modern Nationalism",
+      "Anti-Colonial Movement"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Analyzing",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "26.",
+    "section": "C",
+    "question_type": "Short Answer",
+    "marks": "3",
+    "question_text": "How is planning a widely accepted strategy for judicious use of resources ? Explain with examples.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 60 words.",
+    "topic": "Resources and Development",
+    "sub_topics": [
+      "Resource Planning",
+      "Judicious Use of Resources"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "27.",
+    "section": "C",
+    "question_type": "Short Answer",
+    "marks": "3",
+    "question_text": "Why should Indian farmers practice crop rotation ? Explain any three reasons.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 60 words.",
+    "topic": "Agriculture",
+    "sub_topics": [
+      "Crop Rotation",
+      "Farming Practices"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "28.",
+    "section": "C",
+    "question_type": "Short Answer",
+    "marks": "3",
+    "question_text": "Explain any three challenges before Indian political parties in the present time.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 60 words.",
+    "topic": "Political Parties",
+    "sub_topics": [
+      "Challenges to Political Parties",
+      "Indian Politics"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "29.",
+    "section": "C",
+    "question_type": "Short Answer",
+    "marks": "3",
+    "question_text": "\"People can have different developmental goals.\" Explain the statement with examples.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 60 words.",
+    "topic": "Development",
+    "sub_topics": [
+      "Developmental Goals",
+      "Individual Development",
+      "Economic Development"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "30a",
+    "section": "D",
+    "question_type": "Long Answer",
+    "marks": "5",
+    "question_text": "\"The 1830s were years of great economic hardship in Europe.\" Support the statement with examples.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 120 words.",
+    "topic": "Nationalism in Europe",
+    "sub_topics": [
+      "The Age of Revolutions",
+      "Economic Hardship"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Analyzing",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "30b",
+    "section": "D",
+    "question_type": "Long Answer",
+    "marks": "5",
+    "question_text": "\"Culture played an important role in creating the ideas of a nation in Europe during the early nineteenth century.\u201d Explain the statement with examples.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 120 words.",
+    "topic": "Nationalism in Europe",
+    "sub_topics": [
+      "Role of Culture",
+      "Nation Building"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Analyzing",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "31a",
+    "section": "D",
+    "question_type": "Long Answer",
+    "marks": "5",
+    "question_text": "Explain the significance of industries in the Indian economy.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 120 words.",
+    "topic": "Manufacturing Industries",
+    "sub_topics": [
+      "Importance of Industries",
+      "Economic Development"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "31b",
+    "section": "D",
+    "question_type": "Long Answer",
+    "marks": "5",
+    "question_text": "How are industries responsible for air pollution ? Suggest any three measures to control it.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 120 words.",
+    "topic": "Manufacturing Industries",
+    "sub_topics": [
+      "Industrial Pollution",
+      "Air Pollution",
+      "Pollution Control"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Analyzing",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "32a",
+    "section": "D",
+    "question_type": "Long Answer",
+    "marks": "5",
+    "question_text": "How is democracy better than any other form of government ? Explain with examples.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 120 words.",
+    "topic": "Democracy",
+    "sub_topics": [
+      "Merits of Democracy",
+      "Advantages of Democracy"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Evaluating",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "32b",
+    "section": "D",
+    "question_type": "Long Answer",
+    "marks": "5",
+    "question_text": "How does democracy accommodate social diversities ? Explain with examples.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 120 words.",
+    "topic": "Democracy",
+    "sub_topics": [
+      "Accommodation of Diversity",
+      "Social Diversity"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "33a",
+    "section": "D",
+    "question_type": "Long Answer",
+    "marks": "5",
+    "question_text": "Explain the rising importance of the tertiary sector in India.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 120 words.",
+    "topic": "Sectors of Indian Economy",
+    "sub_topics": [
+      "Tertiary Sector",
+      "Service Sector",
+      "Economic Growth"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "33b",
+    "section": "D",
+    "question_type": "Long Answer",
+    "marks": "5",
+    "question_text": "Explain the difference between organized and unorganized sectors.",
+    "options": [],
+    "constraints": "Answer to these questions should not exceed 120 words.",
+    "topic": "Sectors of Indian Economy",
+    "sub_topics": [
+      "Organized Sector",
+      "Unorganized Sector",
+      "Employment"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "34",
+    "section": "E",
+    "question_type": "Case-Based",
+    "marks": "4",
+    "question_text": "Read the given source and answer the questions that follow :\nJikji\nThe Jikji of Korea is among the world's oldest existing books printed with movable metal type. It contains the essential features of Zen Buddhism. About 150 monks of India, China and Korea are mentioned in the book. It was printed in late 14th century. While the first volume of the book is unavailable, the second one is available in the National Library of France. This work marked an important technical change in the print culture. That is why it was inscribed on the UNESCO Memory of the World Register in 2001.",
+    "options": [],
+    "constraints": "",
+    "topic": "Print Culture and the Modern World",
+    "sub_topics": [
+      "The Print Revolution",
+      "Impact of Printing on Society"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "34.1",
+    "section": "E",
+    "question_type": "Very Short Answer",
+    "marks": "1",
+    "question_text": "Mention the significance of the Jikji in the history of printing.",
+    "options": [],
+    "constraints": "",
+    "topic": "Print Culture and the Modern World",
+    "sub_topics": [
+      "The Print Revolution",
+      "Impact of Printing on Society"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "34.2",
+    "section": "E",
+    "question_type": "Very Short Answer",
+    "marks": "1",
+    "question_text": "Why was the Jikji inscribed on the UNESCO Memory of the World Register in 2001 ?",
+    "options": [],
+    "constraints": "",
+    "topic": "Print Culture and the Modern World",
+    "sub_topics": [
+      "The Print Revolution",
+      "Impact of Printing on Society"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "34.3",
+    "section": "E",
+    "question_type": "Short Answer",
+    "marks": "2",
+    "question_text": "How does the Jikji contribute to the understanding of Zen Buddhism ?",
+    "options": [],
+    "constraints": "",
+    "topic": "Print Culture and the Modern World",
+    "sub_topics": [
+      "The Print Revolution",
+      "Impact of Printing on Society"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "35",
+    "section": "E",
+    "question_type": "Case-Based",
+    "marks": "4",
+    "question_text": "Read the given source and answer the questions that follow :\nSocial and Religious Diversity\nThe Census of India records the religion of each and every Indian after every ten years. The person who fills the Census form visits every household and records the religion of each member of that household exactly the way each person describes it. If someone says she has 'no religion' or that he is an \u2018atheist', this is exactly how it is recorded. Thus we have reliable information on the proportion of different religious communities in the country and how it has changed over the years. The record shows the population proportion of six major religious communities in the country. Since Independence, the total population of each community has increased substantially.",
+    "options": [],
+    "constraints": "",
+    "topic": "Democracy and Diversity",
+    "sub_topics": [
+      "Social Differences",
+      "Accommodating Social Differences"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "35.1",
+    "section": "E",
+    "question_type": "Very Short Answer",
+    "marks": "1",
+    "question_text": "At what interval is census conducted in India ?",
+    "options": [],
+    "constraints": "",
+    "topic": "Democracy and Diversity",
+    "sub_topics": [
+      "Social Differences",
+      "Accommodating Social Differences"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "35.2",
+    "section": "E",
+    "question_type": "Very Short Answer",
+    "marks": "1",
+    "question_text": "Why are Indian census data considered reliable ?",
+    "options": [],
+    "constraints": "",
+    "topic": "Democracy and Diversity",
+    "sub_topics": [
+      "Social Differences",
+      "Accommodating Social Differences"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "35.3",
+    "section": "E",
+    "question_type": "Short Answer",
+    "marks": "2",
+    "question_text": "How is the census an important tool to understand the social diversity in India ?",
+    "options": [],
+    "constraints": "",
+    "topic": "Democracy and Diversity",
+    "sub_topics": [
+      "Social Differences",
+      "Accommodating Social Differences"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "36",
+    "section": "E",
+    "question_type": "Case-Based",
+    "marks": "4",
+    "question_text": "Read the given source and answer the questions that follow :\nSustainability of Development\n\"Recent evidence suggests that the groundwater is under serious threat of overuse in many parts of the country. About 300 districts have reported a water level decline of over 4 metres during the past 20 years. Nearly one-third of the country is overusing their groundwater reserves. In another 25 years, 60 per cent of the country would be doing the same if the present way of using this resource continues. Groundwater overuse is particularly found in the agriculturally prosperous regions of Punjab and Western U.P., hard rock plateau areas of central and south India, some coastal areas and the rapidly growing urban settlements.\u201d",
+    "options": [],
+    "constraints": "",
+    "topic": "Resources and Development",
+    "sub_topics": [
+      "Resource Planning",
+      "Sustainable Development"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "36.1",
+    "section": "E",
+    "question_type": "Very Short Answer",
+    "marks": "1",
+    "question_text": "Explain the meaning of Sustainability of Development.",
+    "options": [],
+    "constraints": "",
+    "topic": "Resources and Development",
+    "sub_topics": [
+      "Resource Planning",
+      "Sustainable Development"
+    ],
+    "difficulty": "Easy",
+    "cognitive_level": "Remembering",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "36.2",
+    "section": "E",
+    "question_type": "Very Short Answer",
+    "marks": "1",
+    "question_text": "Describe the serious threat caused by overuse of underground water.",
+    "options": [],
+    "constraints": "",
+    "topic": "Resources and Development",
+    "sub_topics": [
+      "Resource Planning",
+      "Sustainable Development"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Understanding",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "36.3",
+    "section": "E",
+    "question_type": "Short Answer",
+    "marks": "2",
+    "question_text": "Mention any two suggestions for the farmers to reduce the overuse of the groundwater in agriculture.",
+    "options": [],
+    "constraints": "",
+    "topic": "Resources and Development",
+    "sub_topics": [
+      "Resource Planning",
+      "Sustainable Development"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Applying",
+    "image_associated": "false"
+  },
+  {
+    "question_id": "37a",
+    "section": "F",
+    "question_type": "Map Skill-Based",
+    "marks": "2",
+    "question_text": "Two places 'A' and \u2018B' have been marked on the given political outline map of India (on page 23). Identify them with the help of the following information and write their correct names on the lines drawn near them : A. The place where Gandhiji organized Satyagraha to help the peasants. B. The place where the session of the Indian National Congress was held in 1927.",
+    "options": [],
+    "constraints": "",
+    "topic": "Nationalism in India",
+    "sub_topics": [
+      "Satyagraha",
+      "Indian National Congress Sessions"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Remembering",
+    "image_associated": "true"
+  },
+  {
+    "question_id": "37b",
+    "section": "F",
+    "question_type": "Map Skill-Based",
+    "marks": "3",
+    "question_text": "On the same political outline map of India, locate and label any three of the following with suitable symbols : (i) Leading Coffee-producing State (ii) Durg : Major iron-ore mines (iii) Kochi : Major sea port (iv) Rajiv Gandhi International Airport",
+    "options": [],
+    "constraints": "",
+    "topic": "Resources and Development",
+    "sub_topics": [
+      "Minerals and Energy Resources",
+      "Major Ports",
+      "Agriculture"
+    ],
+    "difficulty": "Medium",
+    "cognitive_level": "Applying",
+    "image_associated": "true"
+  }
+]

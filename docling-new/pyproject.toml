@@ -1,0 +1,26 @@
+[project]
+name = "docling-new"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "docling>=2.28.4",
+    "docling-core>=2.25.0",
+    "fastapi>=0.115.12",
+    "google-generativeai>=0.8.4",
+    "jupyter>=1.1.1",
+    "lancedb>=0.21.1",
+    "openai>=1.68.2",
+    "pillow>=11.2.1",
+    "pydantic>=2.10.6",
+    "pymupdf>=1.25.4",
+    "python-dotenv>=1.0.1",
+    "reportlab>=4.4.0",
+    "sentence-transformers>=4.1.0",
+    "sentencepiece>=0.2.0",
+    "streamlit>=1.43.2",
+    "tiktoken>=0.9.0",
+    "transformers>=4.42.4",
+    "uvicorn>=0.34.0",
+]
